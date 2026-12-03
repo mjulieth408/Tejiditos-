@@ -1,0 +1,130 @@
+[
+  {
+    "id": "fresa-llavero",
+    "name": "Llavero de fresita",
+    "category": "llaveros",
+    "description": "Un detalle pequeño con mucho encanto.",
+    "image": "assets/fresa-llavero.webp",
+    "price": 15000
+  },
+  {
+    "id": "heroe-amigurumi",
+    "name": "Héroe tejido",
+    "category": "amigurumis",
+    "description": "Personaje tejido con mucho detalle.",
+    "image": "assets/heroe-amigurumi.webp",
+    "price": 45000
+  },
+  {
+    "id": "vaquita",
+    "name": "Amigurumi Appa",
+    "category": "amigurumis",
+    "description": "Una tierna amiga hecha puntada a puntada.",
+    "image": "assets/vaquita.webp",
+    "price": 70000
+  },
+  {
+    "id": "vaquita-carita",
+    "name": "Vaquita adorable",
+    "category": "amigurumis",
+    "description": "Su carita llena de ternura.",
+    "image": "assets/vaquita-carita.webp",
+    "price": 30000
+  },
+  {
+    "id": "ramo-tulipan",
+    "name": "Ramo de tulipanes tejidos",
+    "category": "flores",
+    "description": "Flores que acompañan tus momentos especiales.",
+    "image": "assets/ramo-tulipan.webp",
+    "price": 49000
+  },
+  {
+    "id": "fresas",
+    "name": "Mini fresitas tejidas",
+    "category": "amigurumis",
+    "description": "Dulces detalles hechos a mano.",
+    "image": "assets/fresas.webp",
+    "price": 18000
+  },
+  {
+    "id": "ranita-llavero",
+    "name": "Llavero de ranita",
+    "category": "llaveros",
+    "description": "Un compañero alegre para tus llaves.",
+    "image": "assets/ranita-llavero.webp",
+    "price": 15000
+  },
+  {
+    "id": "pollito",
+    "name": "Pollito amarillo",
+    "category": "amigurumis",
+    "description": "Pequeño, suave y lleno de personalidad.",
+    "image": "assets/pollito.webp",
+    "price": 18000
+  },
+  {
+    "id": "corazon-llavero",
+    "name": "Llavero de corazón lila",
+    "category": "llaveros",
+    "description": "Un corazón que puedes llevar contigo.",
+    "image": "assets/corazon-llavero.webp",
+    "price": 15000
+  },
+  {
+    "id": "personaje-rojo",
+    "name": "Muñequito rojo",
+    "category": "amigurumis",
+    "description": "Una creación divertida y expresiva.",
+    "image": "assets/personaje-rojo.webp",
+    "price": 38000
+  },
+  {
+    "id": "gatito-negro",
+    "name": "Gatito de ojitos dorados",
+    "category": "amigurumis",
+    "description": "Un gatito de mirada encantadora.",
+    "image": "assets/gatito-negro.webp",
+    "price": 27000
+  },
+  {
+    "id": "pulpo-lila",
+    "name": "Pulpito lila",
+    "category": "amigurumis",
+    "description": "Ternura en ocho pequeños brazos.",
+    "image": "assets/pulpo-lila.webp",
+    "price": 22000
+  },
+  {
+    "id": "ramo-girasol",
+    "name": "Ramo de girasol",
+    "category": "flores",
+    "description": "Una combinación de flores para sorprender.",
+    "image": "assets/ramo-girasol.webp",
+    "price": 49000
+  },
+  {
+    "id": "conjunto-turquesa",
+    "name": "Conjunto turquesa",
+    "category": "ropa",
+    "description": "Prendas tejidas con delicados acabados.",
+    "image": "assets/conjunto-turquesa.webp",
+    "price": 95000
+  },
+  {
+    "id": "tops-tejidos",
+    "name": "Tops tejidos de colores",
+    "category": "ropa",
+    "description": "Diseños frescos y llenos de personalidad.",
+    "image": "assets/tops-tejidos.webp",
+    "price": 48000
+  },
+  {
+    "id": "conjunto-modelo",
+    "name": "Conjunto turquesa · detalle",
+    "category": "ropa",
+    "description": "Otra vista del conjunto tejido a mano.",
+    "image": "assets/conjunto-modelo.webp",
+    "price": 95000
+  }
+]
